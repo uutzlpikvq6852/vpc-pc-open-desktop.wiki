@@ -1,6 +1,7 @@
+# 概覽
 ![image](https://user-images.githubusercontent.com/114529951/235689689-83df5fca-c18a-4ba3-8ca7-f27338996611.png)
 
-# 頂部欄
+## 頂部欄
 ![image](https://user-images.githubusercontent.com/114529951/235690186-b4dc6f7b-02cd-4d0a-8f26-7ec0ef284e13.png)
 
 + A 網絡是否在線（綠色=在線）（紅色=離線）
@@ -10,7 +11,7 @@
 + E 最小化
 + F 關閉
 
-# 網絡延遲
+## 網絡延遲
 ![image](https://user-images.githubusercontent.com/114529951/235690727-d39abcdc-64bd-4387-afc4-4539283c6e3b.png)
 
 + A 代理前延遲
