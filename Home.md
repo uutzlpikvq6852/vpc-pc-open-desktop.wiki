@@ -113,6 +113,22 @@ vpc 1.0.0-beta.5
 
 参考：[https://github.com/uutzlpikvq6852/vpc-pc-open-desktop/wiki/DNS-1.0](https://github.com/uutzlpikvq6852/vpc-pc-open-desktop/wiki/DNS-1.0)
 
+# 狀態
+
+## 連接
+![T1NI)PZB55LKKA%0F0XX8Q9](https://user-images.githubusercontent.com/114529951/236182283-989978e8-4d8d-42fb-a486-a54f9c8c8e8e.png)
+
+### 狀態
+![image](https://user-images.githubusercontent.com/114529951/236182425-db3b8849-f291-4d0a-8e06-819c6dc0b3b8.png)
+
++ A 正在連接
++ B 關閉
++ C 超時
++ D DNS找唔到IP
+
+
+![image](https://user-images.githubusercontent.com/114529951/236182203-c02d446f-215b-436f-81a5-e011e7fc4056.png)
+
 # 編輯器
 ![image](https://user-images.githubusercontent.com/114529951/236123359-a31d107c-d621-422a-88ed-8ce94518ff8c.png)
 ## 支持語法
