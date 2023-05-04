@@ -126,9 +126,6 @@ vpc 1.0.0-beta.5
 + C 超時
 + D DNS找唔到IP
 
-
-![image](https://user-images.githubusercontent.com/114529951/236182203-c02d446f-215b-436f-81a5-e011e7fc4056.png)
-
 # 編輯器
 ![image](https://user-images.githubusercontent.com/114529951/236123359-a31d107c-d621-422a-88ed-8ce94518ff8c.png)
 ## 支持語法
