@@ -18,6 +18,16 @@
 + http://www.google.com/generate_204
 + http://cp.cloudflare.com/generate_204
 
+## 默認DNS
++ https://223.6.6.6/dns-query
++ https://223.5.5.5/dns-query
++ https://1.12.12.12/dns-query
++ https://120.53.53.53/dns-query
++ https://8.8.4.4/dns-query
++ https://8.8.8.8/dns-query
++ https://1.0.0.1/dns-query
++ https://1.1.1.1/dns-query
+
 # 概覽
 ![image](https://user-images.githubusercontent.com/114529951/235689689-83df5fca-c18a-4ba3-8ca7-f27338996611.png)
 
