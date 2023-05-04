@@ -50,6 +50,13 @@
 + C HTTP 必選
 + D SOCK5\SOCK4 必選
 
+## 内核
+![image](https://user-images.githubusercontent.com/114529951/236127866-390f6198-a065-4ba3-a14b-0384a79d8419.png)
+> 不同核心有不同適配嘅規則。 唔兼容嘅語法會自動過濾，後期會新增Meta同V2Ray嘅語法。
++ A Clash Premium 正在開發
++ B Clash Meta 等待開發
++ C V2Ray Core 等待開發
+
 
 # 編輯器
 ![image](https://user-images.githubusercontent.com/114529951/236123359-a31d107c-d621-422a-88ed-8ce94518ff8c.png)
