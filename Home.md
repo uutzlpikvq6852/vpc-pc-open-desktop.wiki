@@ -28,6 +28,12 @@
 + https://1.0.0.1/dns-query
 + https://1.1.1.1/dns-query
 
+# UA
+```javaScript
+vpc ${version}
+vpc 1.0.0-beta.5
+```
+
 # 概覽
 ![image](https://user-images.githubusercontent.com/114529951/235689689-83df5fca-c18a-4ba3-8ca7-f27338996611.png)
 
