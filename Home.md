@@ -20,3 +20,7 @@
 + D 超時
 + E 高延遲
 + F 測速緊
+
+# 編輯器
+![image](https://user-images.githubusercontent.com/114529951/236123359-a31d107c-d621-422a-88ed-8ce94518ff8c.png)
+
