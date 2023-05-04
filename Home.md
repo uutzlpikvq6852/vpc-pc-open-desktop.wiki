@@ -1,21 +1,22 @@
 # 白名单
 > 程序只會向以下地址請求數據。 如發現其它地址，立刻卸載殺毒。
-## base
-https://cdn.jsdelivr.net
-https://raw.githubusercontent.com
+## 基礎資源
+[https://cdn.jsdelivr.net](https://cdn.jsdelivr.net)
+[https://raw.githubusercontent.com](https://raw.githubusercontent.com)
 ## generate_204
-http://dnet.mb.qq.com
-http://dxp.baidu.com
-http://www.google.com
-http://www.youtube.com
-http://github.com
-http://telegram.org
+[http://dnet.mb.qq.com](http://dnet.mb.qq.com)
+[http://dxp.baidu.com](http://dxp.baidu.com)
+[http://www.google.com](http://www.google.com)
+[http://www.youtube.com](http://www.youtube.com)
+[http://github.com](http://github.com)
+[http://telegram.org](http://telegram.org)
 ## 連通性
-http://edge-http.microsoft.com
-http://connectivitycheck.gstatic.com
-http://dnet.mb.qq.com
-http://www.google-analytics.com
-http://www.google.com
+[http://edge-http.microsoft.com](http://edge-http.microsoft.com)
+[http://connectivitycheck.gstatic.com](http://connectivitycheck.gstatic.com)
+[http://dnet.mb.qq.com](http://dnet.mb.qq.com)
+[http://www.google-analytics.com](http://www.google-analytics.com)
+[http://www.google.com](http://www.google.com)
+[http://cp.cloudflare.com](http://cp.cloudflare.com)
 
 # 概覽
 ![image](https://user-images.githubusercontent.com/114529951/235689689-83df5fca-c18a-4ba3-8ca7-f27338996611.png)
