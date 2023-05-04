@@ -23,4 +23,24 @@
 
 # 編輯器
 ![image](https://user-images.githubusercontent.com/114529951/236123359-a31d107c-d621-422a-88ed-8ce94518ff8c.png)
-
+## 支持語法
+```yaml
+DOMAIN-SUFFIX,qq.com # 網域后缀匹配
+DOMAIN,www.qq.com # 網域匹配
+DOMAIN-KEYWORD,qq # 網域关键字匹配
+IP-CIDR,2620:0:2d0:199::7/32 # IP段匹配
+IP-CIDR,192.168.1.201/32 # IP段匹配
+SRC-IP-CIDR,2620:0:2d0:199::7/32 # 源IP段匹配
+SRC-IP-CIDR,192.168.2.201/32 # 源IP段匹配
+GEOIP,HK # GEO IP Code
+DST-PORT,66 # 目标端口匹配
+SRC-PORT,77 # 源端口匹配
+PROCESS-NAME,Google Chrome2 # 進程名匹配
+PROCESS-PATH,/Applications/Google Chrome2.app/Contents/MacOS/Google Chrome # 進程路徑匹配
+https://dns.qq/dns-query # RFC 8484 DNS over HTTPS
+192.168.1.2 # IPV4
+2620:0:2d0:199::7 # 
+localhost # 本地主機
+DST-PORT-RANGE,80-88 # 目标端口範圍匹配
+SRC-PORT-RANGE,80-88 # 源端口範圍匹配
+```
