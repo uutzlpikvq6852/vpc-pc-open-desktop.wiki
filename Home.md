@@ -41,6 +41,16 @@
 + E 高延遲
 + F 測速緊
 
+# 配置
+## 網關
+![image](https://user-images.githubusercontent.com/114529951/236127096-1a836481-bb24-4971-8f6b-82a0b8b29071.png)
+
++ A 系統代理 可選
++ B 虛擬網卡 可選
++ C HTTP 必選
++ D SOCK5\SOCK4 必選
+
+
 # 編輯器
 ![image](https://user-images.githubusercontent.com/114529951/236123359-a31d107c-d621-422a-88ed-8ce94518ff8c.png)
 ## 支持語法
