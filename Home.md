@@ -57,6 +57,45 @@
 + B Clash Meta 等待開發
 + C V2Ray Core 等待開發
 
+## 節點
+![image](https://user-images.githubusercontent.com/114529951/236128605-9adf3484-a734-4f17-a142-cae984d3b63b.png)
+
++ SSR
++ SSR URL 等待開發
++ SS 
++ SS URL 等待開發
++ Http
++ Socks
++ Clash Url
++ VPC局域網協議
+
+### 規則集
+![image](https://user-images.githubusercontent.com/114529951/236129013-d311912e-ba33-4be8-ac15-b46c8cbd118d.png)
+![image](https://user-images.githubusercontent.com/114529951/236129490-6636b9d8-de79-4eff-a320-9f439f59087a.png)
+
++ A 規則名
++ B 圖標 可選
++ C 預覽
++ D 設定命令 可選
++ E 撤銷命令 可選
++ F 編輯器(参考編輯器篇)
+
+### 以太網
+![image](https://user-images.githubusercontent.com/114529951/236129991-0c284157-b99e-4607-80ef-29e11da46100.png)
+> 選擇出口網卡
+
+### IP協議
+![image](https://user-images.githubusercontent.com/114529951/236130093-21baaa81-61cd-4ad8-bcb6-65dc0122aac4.png)
+
+> 支持程度有限 80%
++ Internet Protocol version 4
++ Internet Protocol version 6
+
+### DNS
+![image](https://user-images.githubusercontent.com/114529951/236130594-d9e29228-3812-444b-a4d1-482cd078af9b.png)
+![image](https://user-images.githubusercontent.com/114529951/236130726-8ac84897-d318-49d6-8a37-52ac2489bcd0.png)
+
+参考：[https://github.com/uutzlpikvq6852/vpc-pc-open-desktop/wiki/DNS-1.0](https://github.com/uutzlpikvq6852/vpc-pc-open-desktop/wiki/DNS-1.0)
 
 # 編輯器
 ![image](https://user-images.githubusercontent.com/114529951/236123359-a31d107c-d621-422a-88ed-8ce94518ff8c.png)
