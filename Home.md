@@ -1,22 +1,22 @@
 # 白名单
 > 程序只會向以下地址請求數據。 如發現其它地址，立刻卸載殺毒。
 ## 基礎資源
-+ [https://cdn.jsdelivr.net](https://cdn.jsdelivr.net)
-+ [https://raw.githubusercontent.com](https://raw.githubusercontent.com)
++ https://cdn.jsdelivr.net/gh/uutzlpikvq6852/vpc-pc-open-desktop@release
++ https://raw.githubusercontent.com/uutzlpikvq6852/vpc-pc-open-desktop/release
 ## generate_204
-+ [http://dnet.mb.qq.com](http://dnet.mb.qq.com)
-+ [http://dxp.baidu.com](http://dxp.baidu.com)
-+ [http://www.google.com](http://www.google.com)
-+ [http://www.youtube.com](http://www.youtube.com)
-+ [http://github.com](http://github.com)
-+ [http://telegram.org](http://telegram.org)
++ http://dnet.mb.qq.com/rsp204
++ http://dxp.baidu.com
++ http://www.google.com/generate_204
++ http://www.youtube.com/generate_204
++ http://github.com/generate_204
++ http://telegram.org/generate_204
 ## 連通性
-+ [http://edge-http.microsoft.com](http://edge-http.microsoft.com)
-+ [http://connectivitycheck.gstatic.com](http://connectivitycheck.gstatic.com)
-+ [http://dnet.mb.qq.com](http://dnet.mb.qq.com)
-+ [http://www.google-analytics.com](http://www.google-analytics.com)
-+ [http://www.google.com](http://www.google.com)
-+ [http://cp.cloudflare.com](http://cp.cloudflare.com)
++ http://edge-http.microsoft.com/captiveportal/generate_204
++ http://connectivitycheck.gstatic.com/generate_204
++ http://dnet.mb.qq.com/rsp204
++ http://www.google-analytics.com/generate_204
++ http://www.google.com/generate_204
++ http://cp.cloudflare.com/generate_204
 
 # 概覽
 ![image](https://user-images.githubusercontent.com/114529951/235689689-83df5fca-c18a-4ba3-8ca7-f27338996611.png)
