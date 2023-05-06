@@ -4,9 +4,9 @@
 ```mermaid
 stateDiagram
   [*] --> IPProtocolInclude
-  IPProtocolInclude --> HostsHandles
-  HostsHandles --> [*]: Y
-  HostsHandles --> DomainHandles: N
+  IPProtocolInclude --> Hosts
+  Hosts --> [*]: Y
+  Hosts --> DomainHandles: N
   DomainHandles --> DefaultNameServer: N
   DomainHandles --> RuleNameServer: Y
   RuleNameServer  --> Proxy
